@@ -1,0 +1,14 @@
+node_modules/
+src/
+README.md
+.gitignore
+.vercelignore
+.eslintrc.json
+.eslintrc.js
+.eslintrc
+postcss.config.mjs
+tailwind.config.ts
+tsconfig.json
+next.config.mjs
+.git/
+.gitattributes
