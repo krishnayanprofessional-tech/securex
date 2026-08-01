@@ -1,14 +1,10 @@
+# Dependencies
 node_modules/
-src/
-README.md
-.gitignore
-.vercelignore
-.eslintrc.json
-.eslintrc.js
-.eslintrc
-postcss.config.mjs
-tailwind.config.ts
-tsconfig.json
-next.config.mjs
+
+# Git files
 .git/
+.gitignore
 .gitattributes
+
+# Dev files (optional)
+README.md
